@@ -1,0 +1,138 @@
+*{
+margin: 0;
+color: #FF8F40;
+font-family:  "Inter", sans-serif;;
+
+}
+
+ul{
+    list-style: none;
+}
+
+a{
+    background-color: #6D22A7;
+    text-decoration: none;
+    padding: 18px 0;
+    border-radius: 12px;
+    font-weight: 400;
+    color: #FF8F40 ;
+}
+
+h1{
+    color: #6D22A7;
+}
+
+header{
+    position: sticky;
+    top: 0;
+    display: flex;
+    background-color: #f6f6f6;
+    height: 9vh;
+    padding: 3vh 64px;
+}
+
+header>img{
+    margin-right: 63%;
+}
+
+header>div{
+    margin-top: 2.5vh;
+    font-size: 16px;
+}
+
+header>div>a{
+    padding: 12px 16px;
+}
+
+.fundon{
+        background-color: #f6f6f6;
+        border-style: none;
+    }
+
+    .titulo{
+        text-align: center;
+        font-size: 64px;
+    }
+
+    main{
+        display: grid;
+        grid-template-columns: 15% 30% 5% 35% 15%;
+        grid-template-rows: 30% 30% 30% 10%;
+    }
+
+    .a1{
+        grid-row: 1;
+    }
+
+    .a2{
+        grid-row: 2;
+    }
+
+    .a3{
+        grid-row: 3;
+    }
+
+    .img{
+        grid-column: 2;
+        margin-top: 80px;
+        text-align: center;
+    }
+
+    .img>h2{
+        color: black;
+    }
+
+    .img>img{
+        width: 100%;
+        border-radius: 33px;
+    }
+
+    .text{
+        grid-column: 4;
+        margin-top: 100px;
+        font-size: 20px;
+    }
+
+    .text>h5{
+        color: black;
+        font-size: 30px;
+    }
+    
+    .text>p{
+        margin-top: 0%;
+    }
+
+footer{
+    display: flex;
+    background-color: #f6f6f6;
+    height: 10vh;
+    padding: 8vh 64px;
+    
+}
+
+footer>ul{
+    display: flex;
+    margin-top: 1.5vh;
+}
+
+footer>ul>li{
+    margin-left: 20px;
+}
+
+.cor{
+    font-size: 20px;
+    font-weight: 500;
+    color: #595959;
+    fill: #595959;
+    padding: 0%;
+    margin-top: 1vh;
+}
+
+.adios{
+    margin-right: 14vw;
+}
+
+.insta{
+    width: 40px;
+    height: 40px;
+}
